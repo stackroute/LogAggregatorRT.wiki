@@ -1,47 +1,20 @@
-# LogAggregatorRT
-Complex Event Processing (aka CEP) using Log Aggregation from multiple sources of data in Real Time
+# Complex Event Processor
+> Real Time Data Analyzer & Visualizer (CEP - RT) also known as LogAggregatorRT
 
-### What is CEP
-[CEP](https://en.wikipedia.org/wiki/Complex_event_processing) is building a Data Intensive (intesive data rate), Real Time data analysis application, which processes data from multiple sources to infer events or patterns, to identify meaningful intelligence or risk and respond to them as quickly as possible.
+[Complex Event Processing](https://en.wikipedia.org/wiki/Complex_event_processing) is a Distributed, Data Intensive, Real time *complex data analysis* tool. It continuously ingests & analyses the live data from multiple sources, to derive operational intelligence to identify potential opportunities, risks and any other meaningful event. Data can be analyzed from more than one source, in relation with the other
 
-Data can be aggregated over period of time or in a specific time window and events can be generated, using which we can infer a inttelligence
+Data analysis watch lists can be configured on the fly and analyzed, graphs are plotted and shared with other users.
 
-Eg: 
-	On a stock price data feed, by contineously calculating the average price of a specific stock's price, we can trigger event if the price is sharply raising/dropping, which can help the trader to think if he/she has to buy or sell the stock
+## Where is it useful
+This application is very useful, where time series data is intensive, flowing with high frequency, fuzzy, intelligence has to be inferred in real time as it happens, to identify assertions & patterns and risk
 
-Simillarly, by detecting a pattern in events, decisions can be made on behalf of user to automatically manage a situation
+##### Example 1:
+> By observing the credit card access pattern of a specific user and by comparing each access with his historic access pattern, flag the access as fraudulent or normal, before the transaction is complete or settled.
 
-Eg: 
-	By observing the credit card access pattern of a specific user and by comparing each access with previous access pattern (historic data), we can decide if the access is normal or fishy
-
+##### Example 2:
+> On a stock price data feed, by continuously calculating the average price of a specific stock's price against the competitors stock price, we can trigger event if the price is sharply raising/dropping due unexpected event at stock's firm, which can help the trader to decide if he/she has to got long or short on the stock
 
 ### How will this help business
-- Using such real time data anlyais, system can provide solutions for [*"Operational intelligence"*](https://en.wikipedia.org/wiki/Operational_intelligence), using which business process can be optimised, greater risk can be averted or have adquate time to handle the situation
+- Using such real time data anlyais, system can provide solutions for [*"Operational intelligence"*](https://en.wikipedia.org/wiki/Operational_intelligence), using which business process can be optimized, greater risk can be averted or have adequate time to handle the situation
 
 - Help business analyse and find root cause of a problem(regular pattern) almost in real time (reduce to minutes instead of hours or days)
-
-### Functional features, which have to be built 
-1. Provide support for multi-tenancy - multiple customers logging to same app, but each of them getting access to only the data they have subscribed to and having access to, as well ensuring change in subscribed data of one customer is not impacting the other customers.
-
-2. Process (aggregate) live data stream to analyse for detecting events and patterns, over a specific time window and against historic data 
-
-3. Implement watchlist definition & saving, execution, displaying 
-
-4. Implement Authoring of streams & theire metadata, dimensions & measures
-
-5. Implement management console to monitor
-
-6. Implement customer dashboard to display operational intelligence and other useful information, which they can share with other user/customers
-
-7. Processing of streams in distributed way for auto scaling with dynamic provisioning of prociessing nodes 
-
-8. //TBD & many more coming as clarity improves
-
-
-### How will you demonstrate the app
-1. Configure (define & save) a data source & streams for an organisation using management console
-2. Display intelligence information as graphs and other artifacts on a dashboard
-3. Configure a time window and instantly start showing analysis of the time windows against historic data and slide the time windows 
-
-	Eg: configure analysis for a specific pattenr in time window T1 (T0 to T10), at end of T10, show the analysis results automatically or in real time and create a new time window T2 (for same T0 to T10 frequency)
-4. //TBD & will elaborate as clarity improves
